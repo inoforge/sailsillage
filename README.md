@@ -4,7 +4,7 @@ Sail Sillage is a responsive cinematic yacht charter concept by Innocent Leonce 
 
 **Live site (automatically deployed):** https://inoforge.github.io/sailsillage/
 
-**Earlier ChatGPT Site:** https://wake-yacht-charter-8437.the-coolking.chatgpt.site
+**ChatGPT Site:** https://sail-sillage.the-coolking.chatgpt.site
 
 ## Run locally
 
@@ -25,7 +25,7 @@ Open http://localhost:8000 in a browser. You can also deploy the contents of `di
 
 ## Deployment and synchronization
 
-The `dist/` directory contains the complete static website; there is no separate framework source or build process. Changes to `dist/` pushed to the `main` branch automatically deploy to GitHub Pages using `.github/workflows/deploy-pages.yml`. The earlier ChatGPT Site is a separate deployment: it does not update automatically when GitHub changes, and changes made in Sites do not automatically update GitHub.
+The `dist/` directory contains the complete static website; there is no separate framework source or build process. Changes to `dist/` pushed to the `main` branch automatically deploy to GitHub Pages using `.github/workflows/deploy-pages.yml`. The ChatGPT Site is a separate deployment: it does not update automatically when GitHub changes, and changes made in Sites do not automatically update GitHub.
 
 ## Notes
 

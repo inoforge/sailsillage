@@ -1,8 +1,8 @@
-# WAKE — Yacht Charter
+# Sail Sillage by Innocent Leonce
 
-A responsive cinematic yacht charter concept inspired by the MotionSites Yacht Charter design. The website includes a scroll-controlled video preview, mobile navigation, yacht imagery, and a demonstration inquiry form.
+Sail Sillage is a responsive cinematic yacht charter concept by Innocent Leonce inspired by the MotionSites Yacht Charter design. The website includes a scroll-controlled video preview, mobile navigation, yacht imagery, and a demonstration inquiry form.
 
-**Live site (automatically deployed):** https://inoforge.github.io/wake-yacht-charter/
+**Live site (automatically deployed):** https://inoforge.github.io/sailsillage/
 
 **Earlier ChatGPT Site:** https://wake-yacht-charter-8437.the-coolking.chatgpt.site
 

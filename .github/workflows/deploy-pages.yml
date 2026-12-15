@@ -1,4 +1,4 @@
-name: Deploy yacht charter site
+name: Deploy Sail Sillage
 
 on:
   push:

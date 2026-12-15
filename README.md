@@ -19,6 +19,7 @@ Open http://localhost:8000 in a browser. You can also deploy the contents of `di
 - `.openai/hosting.json` — the existing ChatGPT Site's hosting identity and static deployment directory.
 - `dist/index.html` — page markup, styles, and interaction logic.
 - `dist/hero.png` and `dist/yacht.png` — generated imagery used by the site.
+- `dist/yacht-charter-preview.mp4` — the seven-second MotionSites preview used for the animated sequence.
 
 ## Deployment and synchronization
 
@@ -26,6 +27,6 @@ The `dist/` directory contains the complete static website; there is no separate
 
 ## Notes
 
-- The animated sequence is a seven-second preview hosted by MotionSites. It requires an internet connection and may stop working if the original host removes it. It is a video rather than an interactive 3D model; review permissions before reusing or redistributing third-party assets.
+- The animated sequence is a local copy of a seven-second MotionSites preview, rather than an interactive 3D model. The preview is third-party content; review permissions before using or redistributing it.
 - The inquiry form is a front-end demonstration. It does not submit or save information.
 - Google Fonts requires an internet connection; system fonts are used as a fallback.

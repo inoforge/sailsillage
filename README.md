@@ -16,8 +16,13 @@ Open http://localhost:8000 in a browser. You can also deploy the contents of `di
 
 ## Project files
 
+- `.openai/hosting.json` — the existing ChatGPT Site's hosting identity and static deployment directory.
 - `dist/index.html` — page markup, styles, and interaction logic.
 - `dist/hero.png` and `dist/yacht.png` — generated imagery used by the site.
+
+## Deployment and synchronization
+
+The `dist/` directory contains the complete static website; there is no separate framework source or build process. The hosting configuration points to the existing ChatGPT Site. This GitHub repository is a copy of the project, not an automatic sync: changes to the GitHub repository do not automatically update the live site, and changes in Sites do not automatically update GitHub.
 
 ## Notes
 

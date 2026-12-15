@@ -2,7 +2,9 @@
 
 A responsive cinematic yacht charter concept inspired by the MotionSites Yacht Charter design. The website includes a scroll-controlled video preview, mobile navigation, yacht imagery, and a demonstration inquiry form.
 
-**Live site:** https://wake-yacht-charter-8437.the-coolking.chatgpt.site
+**Live site (automatically deployed):** https://inoforge.github.io/wake-yacht-charter/
+
+**Earlier ChatGPT Site:** https://wake-yacht-charter-8437.the-coolking.chatgpt.site
 
 ## Run locally
 
@@ -23,7 +25,7 @@ Open http://localhost:8000 in a browser. You can also deploy the contents of `di
 
 ## Deployment and synchronization
 
-The `dist/` directory contains the complete static website; there is no separate framework source or build process. The hosting configuration points to the existing ChatGPT Site. This GitHub repository is a copy of the project, not an automatic sync: changes to the GitHub repository do not automatically update the live site, and changes in Sites do not automatically update GitHub.
+The `dist/` directory contains the complete static website; there is no separate framework source or build process. Changes to `dist/` pushed to the `main` branch automatically deploy to GitHub Pages using `.github/workflows/deploy-pages.yml`. The earlier ChatGPT Site is a separate deployment: it does not update automatically when GitHub changes, and changes made in Sites do not automatically update GitHub.
 
 ## Notes
 

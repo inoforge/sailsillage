@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check the static showcase
+        run: |
+          test -s docs/index.html
+          test -s docs/showcase.css
+          node --check docs/project.js
+          node --check docs/showcase.js
+      - name: Verify the original charter assets
+        run: |
+          test -s docs/charter/index.html
+          test -s docs/charter/hero.png
+          test -s docs/charter/yacht.png
+          test -s docs/charter/yacht-charter-preview.mp4
+          node --check docs/charter/charter.js

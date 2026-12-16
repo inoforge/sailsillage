@@ -1,34 +1,23 @@
-# Sail Sillage by Innocent Leonce
+# Sail Sillage
 
-Sail Sillage is a responsive cinematic yacht charter concept by Innocent Leonce inspired by the MotionSites Yacht Charter design. The website includes a scroll-controlled video preview, mobile navigation, yacht imagery, and a demonstration inquiry form.
+Sail Sillage is a responsive yacht charter concept. It lets visitors explore a vessel and browse a charter experience before reaching an inquiry form demonstration.
 
-**Live site (automatically deployed):** https://inoforge.github.io/sailsillage/
+The [interactive showcase](https://inoforge.github.io/sailsillage/) contains an original 3D vessel with orbit controls and feature hotspots. The [charter page](https://inoforge.github.io/sailsillage/charter/) includes a scroll-linked video, yacht imagery, responsive navigation, and a front-end inquiry form.
 
-**ChatGPT Site:** https://sail-sillage.the-coolking.chatgpt.site
+## Project layout
+
+| Path | Purpose |
+| --- | --- |
+| `docs/index.html` | Project showcase |
+| `docs/charter/` | Charter page, local images, video, and interaction scripts |
+| `.github/workflows/deploy-pages.yml` | Publish `docs/` to GitHub Pages |
 
 ## Run locally
 
-No dependencies or build step are required. From the project directory run:
+Install Python 3 and serve `docs/` from the repository root.
 
 ```sh
-python -m http.server 8000 --directory dist
+python3 -m http.server 8000 --directory docs
 ```
 
-Open http://localhost:8000 in a browser. You can also deploy the contents of `dist/` to a static hosting service.
-
-## Project files
-
-- `.openai/hosting.json` — the existing ChatGPT Site's hosting identity and static deployment directory.
-- `dist/index.html` — page markup, styles, and interaction logic.
-- `dist/hero.png` and `dist/yacht.png` — generated imagery used by the site.
-- `dist/yacht-charter-preview.mp4` — the seven-second MotionSites preview used for the animated sequence.
-
-## Deployment and synchronization
-
-The `dist/` directory contains the complete static website; there is no separate framework source or build process. Changes to `dist/` pushed to the `main` branch automatically deploy to GitHub Pages using `.github/workflows/deploy-pages.yml`. The ChatGPT Site is a separate deployment: it does not update automatically when GitHub changes, and changes made in Sites do not automatically update GitHub.
-
-## Notes
-
-- The animated sequence is a local copy of a seven-second MotionSites preview, rather than an interactive 3D model. The preview is third-party content; review permissions before using or redistributing it.
-- The inquiry form is a front-end demonstration. It does not submit or save information.
-- Google Fonts requires an internet connection; system fonts are used as a fallback.
+Open `http://localhost:8000/` for the showcase or `http://localhost:8000/charter/` for the original page. The form demonstrates the interface and does not send submissions. See [media credits](NOTICE.md) and [LICENSE](LICENSE).
